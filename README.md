@@ -11,6 +11,10 @@
   <a href="https://linkedin.com/in/jonathan-mejorado-lopez"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" /></a>
 </p>
 
+<p align="center">
+  <img width="100%" height="90" alt="" src="https://raw.githubusercontent.com/obviousfancy/Obviousfancy/main/assets/waveform.svg" />
+</p>
+
 ## About me
 
 I build embedded systems from the board to the firmware: PCB design in KiCad, drivers and libraries in C/C++, and digital audio on microcontrollers. I'm also moving into web development with Astro, React and TypeScript.
@@ -107,6 +111,19 @@ I build embedded systems from the board to the firmware: PCB design in KiCad, dr
 
 ➡️ [See all projects](https://obviousfancy.github.io/proyectos/)
 
+## Open source
+
+<table>
+  <tr>
+    <td><a href="https://github.com/obviousfancy/gd32kit"><img alt="gd32kit" src="https://github-readme-stats.vercel.app/api/pin/?username=obviousfancy&theme=tokyonight&hide_border=true&repo=gd32kit" /></a></td>
+    <td><a href="https://github.com/obviousfancy/picosdk"><img alt="picosdk" src="https://github-readme-stats.vercel.app/api/pin/?username=obviousfancy&theme=tokyonight&hide_border=true&repo=picosdk" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/obviousfancy/dotfiles"><img alt="dotfiles" src="https://github-readme-stats.vercel.app/api/pin/?username=obviousfancy&theme=tokyonight&hide_border=true&repo=dotfiles" /></a></td>
+    <td><a href="https://github.com/obviousfancy/readme-manager"><img alt="readme-manager" src="https://github-readme-stats.vercel.app/api/pin/?username=obviousfancy&theme=tokyonight&hide_border=true&repo=readme-manager" /></a></td>
+  </tr>
+</table>
+
 ## Libraries at UNIT Electronics
 
 Part of the **DevLab** ecosystem:
@@ -115,6 +132,10 @@ Part of the **DevLab** ecosystem:
 - **Sensors:** [BMI323](https://github.com/UNIT-Electronics-MX/unit_library_devlab_bmi323) · [MPU6050](https://github.com/UNIT-Electronics-MX/unit_devlab_mpu6050_library) · [TEMT6000](https://github.com/UNIT-Electronics-MX/unit_devlab_temt6000_library) · [GT365xx](https://github.com/UNIT-Electronics-MX/unit_devlab_gt365xx_library) · [Hall effect](https://github.com/UNIT-Electronics-MX/unit_devlab_halleffect_50xx_library) · [LM35](https://github.com/UNIT-Electronics-MX/unit_devlab_lm35_library)
 - **Communication:** [TCAN1051HVD (CAN)](https://github.com/UNIT-Electronics-MX/unit_devlab_tcan1051hvd_library)
 - **LEDs:** [UANIMA](https://github.com/UNIT-Electronics-MX/unit_uanima_library), NeoPixel effects and animations (co-author)
+
+<p align="center">
+  <img width="100%" height="90" alt="" src="https://raw.githubusercontent.com/obviousfancy/Obviousfancy/main/assets/waveform.svg" />
+</p>
 
 ## GitHub activity
 
