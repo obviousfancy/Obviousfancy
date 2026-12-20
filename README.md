@@ -1,9 +1,15 @@
-# Jonathan Mejorado López
+<p align="center">
+  <img width="100%" alt="Jonathan Mejorado López, Embedded Systems Engineer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Jonathan%20Mejorado%20L%C3%B3pez&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Embedded%20Systems%20Engineer%20%C2%B7%20Mexico%20City&descAlignY=56&animation=fadeIn" />
+</p>
 
-**Embedded Systems Engineer** · Firmware in C/C++ · Real-time audio DSP · PCB design · Mexico City
+<p align="center">
+  <img alt="Firmware in C and C++, real-time audio DSP, PCB design in KiCad" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=2BBCDB&center=true&vCenter=true&width=600&lines=Firmware+in+C+%2F+C%2B%2B;Real-time+audio+DSP;PCB+design+in+KiCad;STM32+%C2%B7+RP2040+%C2%B7+ESP32" />
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-obviousfancy.github.io-1f2937?style=for-the-badge&logo=githubpages&logoColor=white)](https://obviousfancy.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://linkedin.com/in/jonathan-mejorado-lopez)
+<p align="center">
+  <a href="https://obviousfancy.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-obviousfancy.github.io-1f2937?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/jonathan-mejorado-lopez"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" /></a>
+</p>
 
 ## About me
 
@@ -29,6 +35,10 @@ I build embedded systems from the board to the firmware: PCB design in KiCad, dr
 
 ## Tech stack
 
+<p align="center">
+  <img alt="C, C++, Python, Bash, Arduino, Raspberry Pi, Linux, Git, GitHub Actions, JavaScript, TypeScript, React, Astro, Tailwind, Vite, LaTeX" src="https://skillicons.dev/icons?i=c,cpp,python,bash,arduino,raspberrypi,linux,git,githubactions,js,ts,react,astro,tailwind,vite,latex&perline=8" />
+</p>
+
 | Area | Technologies |
 | :--- | :--- |
 | **Firmware** | C, C++, bare-metal, CMSIS, HAL, VHDL |
@@ -37,6 +47,31 @@ I build embedded systems from the board to the firmware: PCB design in KiCad, dr
 | **Interfaces** | I2C, SPI, UART, CAN, RS485, SWD |
 | **Web** | HTML, CSS, JavaScript, TypeScript, React, Astro, Tailwind CSS, Vite |
 | **Tools** | Linux, Git, GitHub Actions, Python, Bash, KiCad, Fusion 360, LaTeX |
+
+## Showcase
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/obviousfancy/stm32f103Pulsar"><img height="230" alt="STM32F103 Pulsar USB" src="https://obviousfancy.github.io/img/proyectos/stm32f103-pulsar/pcb-3d.png" /></a><br/>
+      <b>STM32F103 Pulsar USB</b><br/><sub>3D render, not yet prototyped</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/obviousfancy/stm32f103Pulsar"><img height="230" alt="Thermal analysis" src="https://obviousfancy.github.io/img/proyectos/stm32f103-pulsar/mapa-termico.png" /></a><br/>
+      <b>Thermal analysis</b><br/><sub>Pulsar USB board</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/obviousfancy/gd32f150gx"><img height="230" alt="GD32F150 board" src="https://obviousfancy.github.io/img/proyectos/gd32f150/pcb-3d.png" /></a><br/>
+      <b>GD32F150 board</b><br/><sub>3D render</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://obviousfancy.github.io/readme-manager/"><img height="230" alt="README Manager" src="https://obviousfancy.github.io/img/proyectos/readme-manager/app.png" /></a><br/>
+      <b>README Manager</b><br/><sub>Live web app</sub>
+    </td>
+  </tr>
+</table>
 
 ## Featured projects
 
@@ -84,8 +119,17 @@ Part of the **DevLab** ecosystem:
 ## GitHub activity
 
 <p align="center">
-  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Obviousfancy&show_icons=true&theme=dark&hide_border=true" />
-  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Obviousfancy&layout=compact&theme=dark&hide_border=true" />
+  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Obviousfancy&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Obviousfancy&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+<p align="center">
+  <img height="165" alt="Contribution streak" src="https://streak-stats.demolab.com/?user=Obviousfancy&theme=tokyonight&hide_border=true" />
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/obviousfancy/Obviousfancy/output/snake-dark.svg" />
+    <img width="100%" alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/obviousfancy/Obviousfancy/output/snake.svg" />
+  </picture>
 </p>
 
 ## Languages
@@ -98,3 +142,5 @@ Spanish (native) · English (professional) · German (basic)
   Open to collaborations and new opportunities.<br/><br/>
   <a href="https://paypal.me/mejoradoj"><img alt="Support via PayPal" src="https://img.shields.io/badge/Support_my_work-PayPal-00457C?style=flat-square&logo=paypal&logoColor=white" /></a>
 </p>
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=110&section=footer" />
